@@ -1,9 +1,78 @@
 {
- "generated": "2026-12-03T03:43:56.994Z",
+ "generated": "2026-12-04T05:08:46.116Z",
  "pools": {
   "poelmeer": {
    "ok": false,
    "error": "HTTP 403 for https://www.optisport.nl/api/optisport/v1/upcomingeventsschedule"
+  },
+  "binnenzee": {
+   "ok": true,
+   "kind": "weekly",
+   "days": {
+    "1": [
+     [
+      "09:00",
+      "12:00",
+      "Banenzwemmen",
+      [
+       "09:00",
+       "10:00"
+      ]
+     ],
+     [
+      "19:00",
+      "21:00",
+      "Banenzwemmen",
+      null
+     ]
+    ],
+    "2": [
+     [
+      "07:00",
+      "11:00",
+      "Banenzwemmen",
+      null
+     ]
+    ],
+    "3": [
+     [
+      "10:00",
+      "12:00",
+      "Banenzwemmen",
+      null
+     ]
+    ],
+    "4": [
+     [
+      "07:00",
+      "12:00",
+      "Banenzwemmen",
+      null
+     ]
+    ],
+    "5": [
+     [
+      "09:00",
+      "12:00",
+      "Banenzwemmen",
+      null
+     ],
+     [
+      "19:00",
+      "20:00",
+      "Banenzwemmen",
+      null
+     ]
+    ],
+    "7": [
+     [
+      "09:00",
+      "11:00",
+      "Banenzwemmen",
+      null
+     ]
+    ]
+   }
   },
   "vliet": {
    "ok": true,
@@ -177,75 +246,6 @@
       "10:15",
       "12:00",
       "Banenzwemmen"
-     ]
-    ]
-   }
-  },
-  "binnenzee": {
-   "ok": true,
-   "kind": "weekly",
-   "days": {
-    "1": [
-     [
-      "09:00",
-      "12:00",
-      "Banenzwemmen",
-      [
-       "09:00",
-       "10:00"
-      ]
-     ],
-     [
-      "19:00",
-      "21:00",
-      "Banenzwemmen",
-      null
-     ]
-    ],
-    "2": [
-     [
-      "07:00",
-      "11:00",
-      "Banenzwemmen",
-      null
-     ]
-    ],
-    "3": [
-     [
-      "10:00",
-      "12:00",
-      "Banenzwemmen",
-      null
-     ]
-    ],
-    "4": [
-     [
-      "07:00",
-      "12:00",
-      "Banenzwemmen",
-      null
-     ]
-    ],
-    "5": [
-     [
-      "09:00",
-      "12:00",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "19:00",
-      "20:00",
-      "Banenzwemmen",
-      null
-     ]
-    ],
-    "7": [
-     [
-      "09:00",
-      "11:00",
-      "Banenzwemmen",
-      null
      ]
     ]
    }
@@ -582,17 +582,9 @@
   "aquamar": {
    "ok": true,
    "kind": "dated",
-   "from": "2026-12-03",
-   "to": "2026-12-30",
+   "from": "2026-12-04",
+   "to": "2026-12-31",
    "dates": {
-    "2026-12-03": [
-     [
-      "07:30",
-      "18:00",
-      "Banen zwemmen",
-      "Wedstrijdbad"
-     ]
-    ],
     "2026-12-04": [
      [
       "07:30",
@@ -935,6 +927,14 @@
       "17:00",
       "Banen zwemmen (minimaal 1 baan beschikbaar)",
       "Wedstrijdbad (minimaal 1 baan)"
+     ]
+    ],
+    "2027-01-01": [
+     [
+      "13:30",
+      "17:00",
+      "Banen zwemmen (minimaal 1 baan beschikbaar)",
+      "Wedstrijdbad"
      ]
     ]
    }
