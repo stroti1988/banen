@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T15:07:07.217Z",
+ "generated": "2026-12-08T15:26:08.385Z",
  "pools": {
   "poelmeer": {
    "ok": false,
@@ -250,116 +250,6 @@
     ]
    }
   },
-  "sterrenbad": {
-   "ok": true,
-   "kind": "weekly",
-   "days": {
-    "1": [
-     [
-      "07:30",
-      "08:45",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "12:35",
-      "13:15",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "19:30",
-      "20:15",
-      "Banenzwemmen",
-      null
-     ]
-    ],
-    "2": [
-     [
-      "07:30",
-      "09:30",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "12:00",
-      "13:30",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "20:15",
-      "21:00",
-      "Banenzwemmen",
-      null
-     ]
-    ],
-    "3": [
-     [
-      "07:30",
-      "09:00",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "12:00",
-      "13:00",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "19:30",
-      "20:15",
-      "Banenzwemmen",
-      null
-     ]
-    ],
-    "4": [
-     [
-      "07:30",
-      "09:30",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "12:00",
-      "13:00",
-      "Banenzwemmen",
-      null
-     ]
-    ],
-    "5": [
-     [
-      "07:30",
-      "09:30",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "12:00",
-      "13:00",
-      "Banenzwemmen",
-      null
-     ]
-    ],
-    "6": [
-     [
-      "07:30",
-      "08:10",
-      "Banenzwemmen",
-      null
-     ]
-    ],
-    "7": [
-     [
-      "09:00",
-      "10:00",
-      "Banenzwemmen",
-      null
-     ]
-    ]
-   }
-  },
   "wedde": {
    "ok": true,
    "kind": "weekly",
@@ -573,20 +463,122 @@
     ]
    }
   },
+  "sterrenbad": {
+   "ok": true,
+   "kind": "weekly",
+   "days": {
+    "1": [
+     [
+      "07:30",
+      "08:45",
+      "Banenzwemmen",
+      null
+     ],
+     [
+      "12:35",
+      "13:15",
+      "Banenzwemmen",
+      null
+     ],
+     [
+      "19:30",
+      "20:15",
+      "Banenzwemmen",
+      null
+     ]
+    ],
+    "2": [
+     [
+      "07:30",
+      "09:30",
+      "Banenzwemmen",
+      null
+     ],
+     [
+      "12:00",
+      "13:30",
+      "Banenzwemmen",
+      null
+     ],
+     [
+      "20:15",
+      "21:00",
+      "Banenzwemmen",
+      null
+     ]
+    ],
+    "3": [
+     [
+      "07:30",
+      "09:00",
+      "Banenzwemmen",
+      null
+     ],
+     [
+      "12:00",
+      "13:00",
+      "Banenzwemmen",
+      null
+     ],
+     [
+      "19:30",
+      "20:15",
+      "Banenzwemmen",
+      null
+     ]
+    ],
+    "4": [
+     [
+      "07:30",
+      "09:30",
+      "Banenzwemmen",
+      null
+     ],
+     [
+      "12:00",
+      "13:00",
+      "Banenzwemmen",
+      null
+     ]
+    ],
+    "5": [
+     [
+      "07:30",
+      "09:30",
+      "Banenzwemmen",
+      null
+     ],
+     [
+      "12:00",
+      "13:00",
+      "Banenzwemmen",
+      null
+     ]
+    ],
+    "6": [
+     [
+      "07:30",
+      "08:10",
+      "Banenzwemmen",
+      null
+     ]
+    ],
+    "7": [
+     [
+      "09:00",
+      "10:00",
+      "Banenzwemmen",
+      null
+     ]
+    ]
+   }
+  },
   "aquamar": {
    "ok": true,
    "kind": "dated",
-   "from": "2026-12-07",
-   "to": "2027-01-03",
+   "from": "2026-12-08",
+   "to": "2027-01-04",
    "dates": {
-    "2026-12-07": [
-     [
-      "07:30",
-      "18:00",
-      "Banen zwemmen",
-      "Wedstrijdbad"
-     ]
-    ],
     "2026-12-08": [
      [
       "14:00",
@@ -881,18 +873,16 @@
       "Wedstrijdbad (minimaal 1 baan)"
      ]
     ],
-    "2027-01-01": [
-     [
-      "13:30",
-      "17:00",
-      "Banen zwemmen (minimaal 1 baan beschikbaar)",
-      "Wedstrijdbad"
-     ]
-    ],
     "2027-01-02": [
      [
       "10:00",
       "12:00",
+      "Banen zwemmen",
+      "Wedstrijdbad"
+     ],
+     [
+      "13:00",
+      "16:00",
       "Banen zwemmen",
       "Multifunctionele bad"
      ]
@@ -915,6 +905,26 @@
      [
       "07:30",
       "18:00",
+      "Banen zwemmen",
+      "Wedstrijdbad"
+     ]
+    ],
+    "2027-01-05": [
+     [
+      "14:00",
+      "20:30",
+      "Banen zwemmen",
+      "Wedstrijdbad"
+     ],
+     [
+      "12:30",
+      "14:00",
+      "Banen zwemmen",
+      "Multifunctionele bad"
+     ],
+     [
+      "07:30",
+      "12:30",
       "Banen zwemmen",
       "Wedstrijdbad"
      ]
