@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T15:26:08.385Z",
+ "generated": "2026-12-09T17:51:32.777Z",
  "pools": {
   "poelmeer": {
    "ok": false,
@@ -576,29 +576,9 @@
   "aquamar": {
    "ok": true,
    "kind": "dated",
-   "from": "2026-12-08",
-   "to": "2027-01-04",
+   "from": "2026-12-09",
+   "to": "2027-01-05",
    "dates": {
-    "2026-12-08": [
-     [
-      "14:00",
-      "20:30",
-      "Banen zwemmen",
-      "Wedstrijdbad"
-     ],
-     [
-      "12:30",
-      "14:00",
-      "Banen zwemmen",
-      "Multifunctionele bad"
-     ],
-     [
-      "07:30",
-      "12:30",
-      "Banen zwemmen",
-      "Wedstrijdbad"
-     ]
-    ],
     "2026-12-09": [
      [
       "13:30",
@@ -925,6 +905,20 @@
      [
       "07:30",
       "12:30",
+      "Banen zwemmen",
+      "Wedstrijdbad"
+     ]
+    ],
+    "2027-01-06": [
+     [
+      "13:30",
+      "16:00",
+      "Banenzwemmen (2/3 bad beschikbaar)",
+      "Wedstrijdbad"
+     ],
+     [
+      "07:30",
+      "13:30",
       "Banen zwemmen",
       "Wedstrijdbad"
      ]
