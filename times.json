@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T11:24:34.119Z",
+ "generated": "2026-12-25T11:28:10.459Z",
  "pools": {
   "poelmeer": {
    "ok": false,
@@ -67,395 +67,6 @@
     "7": [
      [
       "09:00",
-      "11:00",
-      "Banenzwemmen",
-      null
-     ]
-    ]
-   }
-  },
-  "vliet": {
-   "ok": true,
-   "kind": "weekly",
-   "days": {
-    "1": [
-     [
-      "07:00",
-      "11:00",
-      "Banenzwemmen"
-     ],
-     [
-      "12:30",
-      "15:30",
-      "Banenzwemmen"
-     ],
-     [
-      "19:00",
-      "20:30",
-      "Banenzwemmen"
-     ]
-    ],
-    "2": [
-     [
-      "07:00",
-      "12:00",
-      "Banenzwemmen"
-     ],
-     [
-      "12:30",
-      "16:00",
-      "Banenzwemmen"
-     ],
-     [
-      "19:00",
-      "20:30",
-      "Banenzwemmen"
-     ]
-    ],
-    "3": [
-     [
-      "07:00",
-      "12:00",
-      "Banenzwemmen"
-     ]
-    ],
-    "4": [
-     [
-      "07:00",
-      "12:00",
-      "Banenzwemmen"
-     ],
-     [
-      "12:30",
-      "15:30",
-      "Banenzwemmen"
-     ],
-     [
-      "19:15",
-      "20:45",
-      "Banenzwemmen"
-     ]
-    ],
-    "5": [
-     [
-      "07:00",
-      "11:00",
-      "Banenzwemmen"
-     ],
-     [
-      "12:30",
-      "16:00",
-      "Banenzwemmen"
-     ],
-     [
-      "19:15",
-      "20:30",
-      "Banenzwemmen"
-     ]
-    ],
-    "7": [
-     [
-      "10:30",
-      "13:30",
-      "Banenzwemmen"
-     ]
-    ]
-   }
-  },
-  "zijl": {
-   "ok": true,
-   "kind": "weekly",
-   "days": {
-    "1": [
-     [
-      "07:00",
-      "08:30",
-      "Banenzwemmen"
-     ],
-     [
-      "09:00",
-      "13:30",
-      "Banenzwemmen"
-     ]
-    ],
-    "2": [
-     [
-      "07:00",
-      "08:30",
-      "Banenzwemmen"
-     ],
-     [
-      "09:00",
-      "13:30",
-      "Banenzwemmen"
-     ],
-     [
-      "14:00",
-      "15:30",
-      "Banenzwemmen"
-     ]
-    ],
-    "3": [
-     [
-      "07:00",
-      "08:30",
-      "Banenzwemmen"
-     ],
-     [
-      "09:00",
-      "13:30",
-      "Banenzwemmen"
-     ],
-     [
-      "19:15",
-      "20:30",
-      "Banenzwemmen"
-     ]
-    ],
-    "4": [
-     [
-      "07:00",
-      "08:30",
-      "Banenzwemmen"
-     ],
-     [
-      "09:00",
-      "13:30",
-      "Banenzwemmen"
-     ]
-    ],
-    "5": [
-     [
-      "07:00",
-      "08:30",
-      "Banenzwemmen"
-     ],
-     [
-      "09:00",
-      "13:30",
-      "Banenzwemmen"
-     ],
-     [
-      "14:00",
-      "15:30",
-      "Banenzwemmen"
-     ]
-    ],
-    "7": [
-     [
-      "10:15",
-      "12:00",
-      "Banenzwemmen"
-     ]
-    ]
-   }
-  },
-  "wedde": {
-   "ok": true,
-   "kind": "weekly",
-   "days": {
-    "1": [
-     [
-      "07:00",
-      "09:30",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "07:00",
-      "08:00",
-      "Banenzwemmen - Sportief",
-      null
-     ],
-     [
-      "10:30",
-      "13:00",
-      "Banenzwemmen",
-      [
-       "10:30",
-       "12:00"
-      ]
-     ],
-     [
-      "11:00",
-      "13:00",
-      "Banenzwemmen - Sportief",
-      [
-       "11:00",
-       "12:00"
-      ]
-     ],
-     [
-      "21:00",
-      "22:00",
-      "Banenzwemmen - Sportief",
-      null
-     ]
-    ],
-    "2": [
-     [
-      "07:00",
-      "08:00",
-      "Banenzwemmen - Sportief",
-      null
-     ],
-     [
-      "07:00",
-      "13:00",
-      "Banenzwemmen",
-      [
-       "07:00",
-       "12:00"
-      ]
-     ],
-     [
-      "20:00",
-      "22:00",
-      "Banenzwemmen - Sportief",
-      null
-     ]
-    ],
-    "3": [
-     [
-      "07:00",
-      "08:00",
-      "Banenzwemmen - Sportief",
-      null
-     ],
-     [
-      "07:00",
-      "09:30",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "09:30",
-      "10:15",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "10:15",
-      "13:00",
-      "Banenzwemmen",
-      [
-       "10:15",
-       "12:00"
-      ]
-     ],
-     [
-      "11:00",
-      "13:00",
-      "Banenzwemmen - Sportief",
-      [
-       "11:00",
-       "12:00"
-      ]
-     ],
-     [
-      "20:00",
-      "22:00",
-      "Banenzwemmen - Sportief",
-      null
-     ]
-    ],
-    "4": [
-     [
-      "07:00",
-      "08:00",
-      "Banenzwemmen - Sportief",
-      null
-     ],
-     [
-      "07:00",
-      "09:30",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "09:15",
-      "10:45",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "10:45",
-      "13:00",
-      "Banenzwemmen",
-      [
-       "10:45",
-       "12:00"
-      ]
-     ],
-     [
-      "11:00",
-      "13:00",
-      "Banenzwemmen - Sportief",
-      [
-       "11:00",
-       "12:00"
-      ]
-     ],
-     [
-      "20:00",
-      "22:00",
-      "Banenzwemmen - Sportief",
-      null
-     ]
-    ],
-    "5": [
-     [
-      "07:00",
-      "09:15",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "07:00",
-      "08:00",
-      "Banenzwemmen - Sportief",
-      null
-     ],
-     [
-      "09:15",
-      "10:45",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "10:45",
-      "13:00",
-      "Banenzwemmen",
-      [
-       "10:45",
-       "12:00"
-      ]
-     ],
-     [
-      "11:00",
-      "13:00",
-      "Banenzwemmen - Sportief",
-      [
-       "11:00",
-       "12:00"
-      ]
-     ],
-     [
-      "21:00",
-      "22:00",
-      "Banenzwemmen - Sportief",
-      null
-     ]
-    ],
-    "7": [
-     [
-      "09:30",
-      "11:00",
-      "Banenzwemmen - Sportief",
-      null
-     ],
-     [
-      "09:30",
       "11:00",
       "Banenzwemmen",
       null
@@ -573,26 +184,401 @@
     ]
    }
   },
+  "wedde": {
+   "ok": true,
+   "kind": "weekly",
+   "days": {
+    "1": [
+     [
+      "07:00",
+      "09:30",
+      "Banenzwemmen",
+      null
+     ],
+     [
+      "07:00",
+      "08:00",
+      "Banenzwemmen - Sportief",
+      null
+     ],
+     [
+      "10:30",
+      "13:00",
+      "Banenzwemmen",
+      [
+       "10:30",
+       "12:00"
+      ]
+     ],
+     [
+      "11:00",
+      "13:00",
+      "Banenzwemmen - Sportief",
+      [
+       "11:00",
+       "12:00"
+      ]
+     ],
+     [
+      "21:00",
+      "22:00",
+      "Banenzwemmen - Sportief",
+      null
+     ]
+    ],
+    "2": [
+     [
+      "07:00",
+      "08:00",
+      "Banenzwemmen - Sportief",
+      null
+     ],
+     [
+      "07:00",
+      "13:00",
+      "Banenzwemmen",
+      [
+       "07:00",
+       "12:00"
+      ]
+     ],
+     [
+      "20:00",
+      "22:00",
+      "Banenzwemmen - Sportief",
+      null
+     ]
+    ],
+    "3": [
+     [
+      "07:00",
+      "09:30",
+      "Banenzwemmen",
+      null
+     ],
+     [
+      "07:00",
+      "08:00",
+      "Banenzwemmen - Sportief",
+      null
+     ],
+     [
+      "09:30",
+      "10:15",
+      "Banenzwemmen",
+      null
+     ],
+     [
+      "10:15",
+      "13:00",
+      "Banenzwemmen",
+      [
+       "10:15",
+       "12:00"
+      ]
+     ],
+     [
+      "11:00",
+      "13:00",
+      "Banenzwemmen - Sportief",
+      [
+       "11:00",
+       "12:00"
+      ]
+     ],
+     [
+      "20:00",
+      "22:00",
+      "Banenzwemmen - Sportief",
+      null
+     ]
+    ],
+    "4": [
+     [
+      "07:00",
+      "09:30",
+      "Banenzwemmen",
+      null
+     ],
+     [
+      "07:00",
+      "08:00",
+      "Banenzwemmen - Sportief",
+      null
+     ],
+     [
+      "09:15",
+      "10:45",
+      "Banenzwemmen",
+      null
+     ],
+     [
+      "10:45",
+      "13:00",
+      "Banenzwemmen",
+      [
+       "10:45",
+       "12:00"
+      ]
+     ],
+     [
+      "11:00",
+      "13:00",
+      "Banenzwemmen - Sportief",
+      [
+       "11:00",
+       "12:00"
+      ]
+     ],
+     [
+      "20:00",
+      "22:00",
+      "Banenzwemmen - Sportief",
+      null
+     ]
+    ],
+    "5": [
+     [
+      "07:00",
+      "08:00",
+      "Banenzwemmen - Sportief",
+      null
+     ],
+     [
+      "07:00",
+      "09:15",
+      "Banenzwemmen",
+      null
+     ],
+     [
+      "09:15",
+      "10:45",
+      "Banenzwemmen",
+      null
+     ],
+     [
+      "10:45",
+      "13:00",
+      "Banenzwemmen",
+      [
+       "10:45",
+       "12:00"
+      ]
+     ],
+     [
+      "11:00",
+      "13:00",
+      "Banenzwemmen - Sportief",
+      [
+       "11:00",
+       "12:00"
+      ]
+     ],
+     [
+      "21:00",
+      "22:00",
+      "Banenzwemmen - Sportief",
+      null
+     ]
+    ],
+    "7": [
+     [
+      "09:30",
+      "11:00",
+      "Banenzwemmen - Sportief",
+      null
+     ],
+     [
+      "09:30",
+      "11:00",
+      "Banenzwemmen",
+      null
+     ]
+    ]
+   }
+  },
+  "zijl": {
+   "ok": true,
+   "kind": "weekly",
+   "days": {
+    "1": [
+     [
+      "07:00",
+      "08:30",
+      "Banenzwemmen"
+     ],
+     [
+      "09:00",
+      "13:30",
+      "Banenzwemmen"
+     ]
+    ],
+    "2": [
+     [
+      "07:00",
+      "08:30",
+      "Banenzwemmen"
+     ],
+     [
+      "09:00",
+      "13:30",
+      "Banenzwemmen"
+     ],
+     [
+      "14:00",
+      "15:30",
+      "Banenzwemmen"
+     ]
+    ],
+    "3": [
+     [
+      "07:00",
+      "08:30",
+      "Banenzwemmen"
+     ],
+     [
+      "09:00",
+      "13:30",
+      "Banenzwemmen"
+     ],
+     [
+      "19:15",
+      "20:30",
+      "Banenzwemmen"
+     ]
+    ],
+    "4": [
+     [
+      "07:00",
+      "08:30",
+      "Banenzwemmen"
+     ],
+     [
+      "09:00",
+      "13:30",
+      "Banenzwemmen"
+     ]
+    ],
+    "5": [
+     [
+      "07:00",
+      "08:30",
+      "Banenzwemmen"
+     ],
+     [
+      "09:00",
+      "13:30",
+      "Banenzwemmen"
+     ],
+     [
+      "14:00",
+      "15:30",
+      "Banenzwemmen"
+     ]
+    ],
+    "7": [
+     [
+      "10:15",
+      "12:00",
+      "Banenzwemmen"
+     ]
+    ]
+   }
+  },
+  "vliet": {
+   "ok": true,
+   "kind": "weekly",
+   "days": {
+    "1": [
+     [
+      "07:00",
+      "11:00",
+      "Banenzwemmen"
+     ],
+     [
+      "12:30",
+      "15:30",
+      "Banenzwemmen"
+     ],
+     [
+      "19:00",
+      "20:30",
+      "Banenzwemmen"
+     ]
+    ],
+    "2": [
+     [
+      "07:00",
+      "12:00",
+      "Banenzwemmen"
+     ],
+     [
+      "12:30",
+      "16:00",
+      "Banenzwemmen"
+     ],
+     [
+      "19:00",
+      "20:30",
+      "Banenzwemmen"
+     ]
+    ],
+    "3": [
+     [
+      "07:00",
+      "12:00",
+      "Banenzwemmen"
+     ]
+    ],
+    "4": [
+     [
+      "07:00",
+      "12:00",
+      "Banenzwemmen"
+     ],
+     [
+      "12:30",
+      "15:30",
+      "Banenzwemmen"
+     ],
+     [
+      "19:15",
+      "20:45",
+      "Banenzwemmen"
+     ]
+    ],
+    "5": [
+     [
+      "07:00",
+      "11:00",
+      "Banenzwemmen"
+     ],
+     [
+      "12:30",
+      "16:00",
+      "Banenzwemmen"
+     ],
+     [
+      "19:15",
+      "20:30",
+      "Banenzwemmen"
+     ]
+    ],
+    "7": [
+     [
+      "10:30",
+      "13:30",
+      "Banenzwemmen"
+     ]
+    ]
+   }
+  },
   "aquamar": {
    "ok": true,
    "kind": "dated",
-   "from": "2026-12-24",
-   "to": "2027-01-20",
+   "from": "2026-12-25",
+   "to": "2027-01-21",
    "dates": {
-    "2026-12-24": [
-     [
-      "07:30",
-      "12:00",
-      "Banen zwemmen",
-      "Wedstrijdbad"
-     ],
-     [
-      "12:00",
-      "17:00",
-      "Banen zwemmen (minimaal 1 baan beschikbaar)",
-      "Wedstrijdbad"
-     ]
-    ],
     "2026-12-27": [
      [
       "10:00",
@@ -915,6 +901,20 @@
       "18:00",
       "Banen zwemmen",
       "Wedstrijdbad"
+     ]
+    ],
+    "2027-01-22": [
+     [
+      "07:30",
+      "18:00",
+      "Banen zwemmen",
+      "Wedstrijdbad"
+     ],
+     [
+      "20:00",
+      "22:00",
+      "Banen zwemmen",
+      "Multifunctionele bad"
      ]
     ]
    }
