@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T11:28:10.459Z",
+ "generated": "2026-12-26T10:55:25.634Z",
  "pools": {
   "poelmeer": {
    "ok": false,
@@ -68,116 +68,6 @@
      [
       "09:00",
       "11:00",
-      "Banenzwemmen",
-      null
-     ]
-    ]
-   }
-  },
-  "sterrenbad": {
-   "ok": true,
-   "kind": "weekly",
-   "days": {
-    "1": [
-     [
-      "07:30",
-      "08:45",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "12:35",
-      "13:15",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "19:30",
-      "20:15",
-      "Banenzwemmen",
-      null
-     ]
-    ],
-    "2": [
-     [
-      "07:30",
-      "09:30",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "12:00",
-      "13:30",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "20:15",
-      "21:00",
-      "Banenzwemmen",
-      null
-     ]
-    ],
-    "3": [
-     [
-      "07:30",
-      "09:00",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "12:00",
-      "13:00",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "19:30",
-      "20:15",
-      "Banenzwemmen",
-      null
-     ]
-    ],
-    "4": [
-     [
-      "07:30",
-      "09:30",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "12:00",
-      "13:00",
-      "Banenzwemmen",
-      null
-     ]
-    ],
-    "5": [
-     [
-      "07:30",
-      "09:30",
-      "Banenzwemmen",
-      null
-     ],
-     [
-      "12:00",
-      "13:00",
-      "Banenzwemmen",
-      null
-     ]
-    ],
-    "6": [
-     [
-      "07:30",
-      "08:10",
-      "Banenzwemmen",
-      null
-     ]
-    ],
-    "7": [
-     [
-      "09:00",
-      "10:00",
       "Banenzwemmen",
       null
      ]
@@ -397,90 +287,112 @@
     ]
    }
   },
-  "zijl": {
+  "sterrenbad": {
    "ok": true,
    "kind": "weekly",
    "days": {
     "1": [
      [
-      "07:00",
-      "08:30",
-      "Banenzwemmen"
+      "07:30",
+      "08:45",
+      "Banenzwemmen",
+      null
      ],
      [
-      "09:00",
-      "13:30",
-      "Banenzwemmen"
+      "12:35",
+      "13:15",
+      "Banenzwemmen",
+      null
+     ],
+     [
+      "19:30",
+      "20:15",
+      "Banenzwemmen",
+      null
      ]
     ],
     "2": [
      [
-      "07:00",
-      "08:30",
-      "Banenzwemmen"
+      "07:30",
+      "09:30",
+      "Banenzwemmen",
+      null
      ],
      [
-      "09:00",
+      "12:00",
       "13:30",
-      "Banenzwemmen"
+      "Banenzwemmen",
+      null
      ],
      [
-      "14:00",
-      "15:30",
-      "Banenzwemmen"
+      "20:15",
+      "21:00",
+      "Banenzwemmen",
+      null
      ]
     ],
     "3": [
      [
-      "07:00",
-      "08:30",
-      "Banenzwemmen"
-     ],
-     [
+      "07:30",
       "09:00",
-      "13:30",
-      "Banenzwemmen"
+      "Banenzwemmen",
+      null
      ],
      [
-      "19:15",
-      "20:30",
-      "Banenzwemmen"
+      "12:00",
+      "13:00",
+      "Banenzwemmen",
+      null
+     ],
+     [
+      "19:30",
+      "20:15",
+      "Banenzwemmen",
+      null
      ]
     ],
     "4": [
      [
-      "07:00",
-      "08:30",
-      "Banenzwemmen"
+      "07:30",
+      "09:30",
+      "Banenzwemmen",
+      null
      ],
      [
-      "09:00",
-      "13:30",
-      "Banenzwemmen"
+      "12:00",
+      "13:00",
+      "Banenzwemmen",
+      null
      ]
     ],
     "5": [
      [
-      "07:00",
-      "08:30",
-      "Banenzwemmen"
+      "07:30",
+      "09:30",
+      "Banenzwemmen",
+      null
      ],
      [
-      "09:00",
-      "13:30",
-      "Banenzwemmen"
-     ],
+      "12:00",
+      "13:00",
+      "Banenzwemmen",
+      null
+     ]
+    ],
+    "6": [
      [
-      "14:00",
-      "15:30",
-      "Banenzwemmen"
+      "07:30",
+      "08:10",
+      "Banenzwemmen",
+      null
      ]
     ],
     "7": [
      [
-      "10:15",
-      "12:00",
-      "Banenzwemmen"
+      "09:00",
+      "10:00",
+      "Banenzwemmen",
+      null
      ]
     ]
    }
@@ -573,11 +485,99 @@
     ]
    }
   },
+  "zijl": {
+   "ok": true,
+   "kind": "weekly",
+   "days": {
+    "1": [
+     [
+      "07:00",
+      "08:30",
+      "Banenzwemmen"
+     ],
+     [
+      "09:00",
+      "13:30",
+      "Banenzwemmen"
+     ]
+    ],
+    "2": [
+     [
+      "07:00",
+      "08:30",
+      "Banenzwemmen"
+     ],
+     [
+      "09:00",
+      "13:30",
+      "Banenzwemmen"
+     ],
+     [
+      "14:00",
+      "15:30",
+      "Banenzwemmen"
+     ]
+    ],
+    "3": [
+     [
+      "07:00",
+      "08:30",
+      "Banenzwemmen"
+     ],
+     [
+      "09:00",
+      "13:30",
+      "Banenzwemmen"
+     ],
+     [
+      "19:15",
+      "20:30",
+      "Banenzwemmen"
+     ]
+    ],
+    "4": [
+     [
+      "07:00",
+      "08:30",
+      "Banenzwemmen"
+     ],
+     [
+      "09:00",
+      "13:30",
+      "Banenzwemmen"
+     ]
+    ],
+    "5": [
+     [
+      "07:00",
+      "08:30",
+      "Banenzwemmen"
+     ],
+     [
+      "09:00",
+      "13:30",
+      "Banenzwemmen"
+     ],
+     [
+      "14:00",
+      "15:30",
+      "Banenzwemmen"
+     ]
+    ],
+    "7": [
+     [
+      "10:15",
+      "12:00",
+      "Banenzwemmen"
+     ]
+    ]
+   }
+  },
   "aquamar": {
    "ok": true,
    "kind": "dated",
-   "from": "2026-12-25",
-   "to": "2027-01-21",
+   "from": "2026-12-26",
+   "to": "2027-01-22",
    "dates": {
     "2026-12-27": [
      [
@@ -913,6 +913,20 @@
      [
       "20:00",
       "22:00",
+      "Banen zwemmen",
+      "Multifunctionele bad"
+     ]
+    ],
+    "2027-01-23": [
+     [
+      "10:00",
+      "12:00",
+      "Banen zwemmen",
+      "Wedstrijdbad"
+     ],
+     [
+      "13:00",
+      "16:00",
       "Banen zwemmen",
       "Multifunctionele bad"
      ]
